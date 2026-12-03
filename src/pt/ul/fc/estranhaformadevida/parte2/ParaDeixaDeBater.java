@@ -6,7 +6,7 @@ public class ParaDeixaDeBater {
     public static void paraDeixaDeBater() {
         // XXX: Sem argumentos, corre em modo lento, usado só durante o desenvolvimento. Antes de
         // publicar, passar modoRapido = true!
-        paraDeixaDeBater(false);
+        paraDeixaDeBater(true);
     }
 
     public static void paraDeixaDeBater(boolean modoRapido) {

@@ -63,7 +63,7 @@ public class QuemLheDariaOCondao {
         ParaDeixaDeBater.seNaoSabesOndeVais();
         // Este atraso é só para depuração. Mudar para 0 quando acabarem os testes,
         // senão fica tudo lentíssimo
-        ParaDeixaDeBater.porQueTeimasEmCorrer(10_000);
+        ParaDeixaDeBater.porQueTeimasEmCorrer(0);
         ParaDeixaDeBater.euNaoTeAcompanhoMais();
         ParaDeixaDeBater.seNaoSabesOndeVais2();
         ParaDeixaDeBater.paraDeixaDeBater2();
